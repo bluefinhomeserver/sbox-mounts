@@ -22,6 +22,7 @@ Games are ordered within each engine by the share of applicable features support
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Neon White](https://store.steampowered.com/app/1533420) | `Neon White` | ➖ | ❔ | ➖ | ✅ | ➖ | ➖ | ➖ |
 | [Signalis](https://store.steampowered.com/app/1262350) | `Signalis` | ❔ | ❔ | ❔ | ❔ | ❔ | ❔ | ❔ |
+| [Plateup!](https://store.steampowered.com/app/1599600) | `Plateup` | ❔ | ❔ | ❔ | ❔ | ❔ | ❔ | ❔ |
 
 ## Development
 You will need a copy of s&box to develop mounts. You can get it on [Steam](https://store.steampowered.com/app/590830/sbox/) and switch to the [staging branch](https://sbox.game/dev/doc/getting-started/staging-branch), or  [build it from source](https://github.com/Facepunch/sbox-public).
